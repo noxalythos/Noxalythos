@@ -1,16 +1,13 @@
-## Hi there 👋
+![noxalythos.com](https://i.imgur.com/gsPioOQ.png)
 
-<!--
-**noxalythos/Noxalythos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Register on our platform, log in securely, and unlock the power of automated purchases with cryptocurrency. No hassle, no delay — just a smooth experience where your credits are topped up instantly after payment. Start packing your Portable Executables right away!
 
-Here are some ideas to get you started:
+-Seamless crypto payments, 24/7 auto buy
+-Register, log in, and kick off your PE packing workflow
+-Secure, fast transactions powered by blockchain
+-Focus on developing, and we handle the rest
+-Get ready to supercharge your PE protection process with the simplicity of crypto auto buy!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+No vouch copies — only genuine, fully licensed versions
+No support for .NET executables — pure native binaries only
+Use statically linked Portable Executables to ensure standalone, fully self-contained, and secure files
