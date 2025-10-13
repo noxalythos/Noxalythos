@@ -1,6 +1,6 @@
 ![noxalythos.com](https://i.imgur.com/gsPioOQ.png)
 
-***Register on our platform, log in securely, and unlock the power of automated purchases with cryptocurrency. No hassle, no delay — just a smooth experience where your credits are topped up instantly after payment. Start packing your Portable Executables right away!***
+***Register at our platform, log in securely, and unlock the power of automated purchases with cryptocurrency. No hassle, no delay — just a smooth experience where your credits are topped up instantly after payment. Start packing your Portable Executables right away!***
 
 -Seamless crypto payments, 24/7 auto buy
 -Register, log in, and kick off your PE packing workflow
